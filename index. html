@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصات التعلم الإلكتروني | ثريا أحمد</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>منصات التعلم الإلكتروني</h1>
+  <p>Google Classroom و Moodle ودورهما في ربط الطالب بالمعلم والمحتوى</p>
+  <p class="name">الاسم: ثريا أحمد عبداللطيف الخولي | الرقم الجامعي: 2503573</p>
+
+  <button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+  <p id="welcomeMsg"></p>
+
+  <button id="colorBtn">تغيير لون الخلفية 🎨</button>
+</header>
+
+<nav>
+  <a href="#intro">المقدمة</a>
+  <a href="#how">كيف تعمل؟</a>
+  <a href="#classroom">Google Classroom</a>
+  <a href="#moodle">Moodle</a>
+  <a href="#compare">المقارنة</a>
+  <a href="#challenges">التحديات</a>
+</nav>
+
+<main>
+  <section id="intro" class="card">
+    <h2>المقدمة</h2>
+    <p>أصبحت منصات التعلم الإلكتروني من الأدوات المهمة في التعليم الحديث؛ فهي توفر بيئة رقمية تجمع المعلم والطلاب والمحتوى التعليمي في مكان واحد، وتساعد على تنظيم الدروس والواجبات والاختبارات والتواصل ومتابعة التقدم.</p>
+    <p>ولا يقتصر دورها على عرض المعلومات، بل يمتد إلى دعم التفاعل والتعاون وتقديم التغذية الراجعة، سواء كان التعلم عن بُعد أو مكملاً للتعليم داخل الفصل.</p>
+  </section>
+
+  <section id="how" class="card">
+    <h2>أولاً: مفهوم منصات التعلم الإلكتروني</h2>
+    <p>منصة التعلم الإلكتروني هي نظام رقمي يُستخدم لإدارة عملية التعلم وتقديم المحتوى والأنشطة ومتابعة أداء المتعلمين. وتُعرف بعض هذه الأنظمة باسم أنظمة إدارة التعلم (LMS).</p>
+  </section>
+
+  <section class="card">
+    <h2>ثانياً: كيفية عمل المنصات</h2>
+    <ul>
+      <li><b>إنشاء الصف:</b> ينشئ المعلم مساحة للمادة ويضيف الطلاب إليها.</li>
+      <li><b>نشر المحتوى:</b> يرفع المعلم ملفات الشرح والعروض والفيديو.</li>
+      <li><b>إدارة الواجبات:</b> يحدد المطلوب وطريقة التسليم والموعد النهائي.</li>
+      <li><b>التفاعل:</b> من خلال الإعلانات والتعليقات والمناقشات.</li>
+      <li><b>التقييم:</b> يراجع المعلم الأعمال ويضع الدرجات والملاحظات.</li>
+    </ul>
+  </section>
+
+  <section id="classroom" class="card">
+    <h2>ثالثاً: منصة Google Classroom</h2>
+    <p>خدمة تعليمية تساعد المعلم على تنظيم الصفوف والواجبات والتواصل مع الطلاب، وتتكامل مع أدوات مثل Google Drive و Docs و Forms و Gmail.</p>
+    <p><b>مميزاتها:</b> سهولة الاستخدام، والتكامل مع أدوات جوجل، والوصول عبر الويب أو الهاتف.</p>
+  </section>
+
+  <section id="moodle" class="card">
+    <h2>رابعاً: منصة Moodle</h2>
+    <p>نظام لإدارة التعلم يُستخدم لإنشاء المقررات الرقمية وتنظيم الأنشطة والموارد والتقييم. وتستطيع المؤسسات تهيئة بيئة Moodle بما يناسب برامجها.</p>
+    <p><b>مميزاتها:</b> مرونة كبيرة في تصميم المقرر، وإضافة أنشطة متنوعة مثل المنتديات والاختبارات.</p>
+  </section>
+
+  <section id="compare" class="card">
+    <h2>خامساً: مقارنة موجزة بين المنصتين</h2>
+    <table>
+      <tr><th>وجه المقارنة</th><th>Google Classroom</th><th>Moodle</th></tr>
+      <tr><td>سهولة الاستخدام</td><td>سهلة جداً وبسيطة</td><td>تحتاج تدريب أكثر</td></tr>
+      <tr><td>التخصيص</td><td>محدود</td><td>واسع جداً</td></tr>
+      <tr><td>الأنسب لـ</td><td>الصفوف الصغيرة</td><td>المؤسسات والجامعات</td></tr>
+    </table>
+
+    <button id="toggleBtn">إظهار / إخفاء الخلاصة 👇</button>
+    <div id="summaryBox">
+      <p><b>الخلاصة:</b> لا توجد منصة أفضل في كل الحالات، الاختيار يعتمد على أهداف المقرر وعدد الطلاب والدعم الفني.</p>
+    </div>
+  </section>
+
+  <section id="challenges" class="card">
+    <h2>سادساً: التحديات ومتطلبات الاستخدام الفعال</h2>
+    <ul>
+      <li>الفجوة الرقمية: عدم توافر جهاز أو إنترنت عند كل الطلاب.</li>
+      <li>التفاعل والدافعية: قد يشعر بعض الطلاب بالعزلة.</li>
+      <li>الخصوصية والأمان: يجب استخدام الحسابات المعتمدة.</li>
+      <li>جودة المحتوى: يجب أن يكون واضحاً ومنظماً.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>الخاتمة</h2>
+    <p>تُعد منصات التعلم الإلكتروني وسيلة عملية لتنظيم المحتوى والواجبات والتواصل والتقييم، وتساعد على بناء صلة مستمرة بين الطالب والمعلم والمادة التعليمية. لكن الفائدة لا تتحقق بمجرد استخدام التقنية، بل ترتبط بجودة التدريس والتفاعل الإنساني.</p>
+    <h3>المراجع</h3>
+    <p>[1] UNESCO (2023). Technology in education.<br>
+    [2] Google Classroom Help.<br>
+    [3] Google for Education - Classroom.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Final Task - ثريا أحمد عبداللطيف الخولي - 2503573</p>
+</footer>
+
+<script>
+// زر الترحيب
+document.getElementById("welcomeBtn").addEventListener("click", function() {
+  document.getElementById("welcomeMsg").textContent = "أهلاً بيك في موقعي! نورت صفحة منصات التعلم الإلكتروني 🌟";
+});
+
+// زر تغيير لون الخلفية
+let colors = ["#eef2f7", "#fff3e0", "#e8f5e9", "#fce4ec"];
+let i = 0;
+document.getElementById("colorBtn").addEventListener("click", function() {
+  i = (i + 1) % colors.length;
+  document.body.style.backgroundColor = colors[i];
+});
+
+// زر إظهار / إخفاء الخلاصة
+document.getElementById("toggleBtn").addEventListener("click", function() {
+  let box = document.getElementById("summaryBox");
+  if (box.style.display === "none") {
+    box.style.display = "block";
+  } else {
+    box.style.display = "none";
+  }
+});
+</script>
+
+</body>
+</html>
